@@ -1,0 +1,26 @@
+@import "tailwindcss";
+
+input::-webkit-calendar-picker-indicator {
+  color-scheme: light;
+  color: white;
+}
+
+.ds-button:hover {
+  cursor: pointer;
+  background: #1E3A8A;
+  border: 1.5px solid #1E3A8A;
+}
+
+.ds-button:focus {
+  background: #1E3A8A;
+  border: 1.5px solid #1E3A8A;
+}
+
+.ds-active:active {
+  background: #1E3A8A;
+  border: 1.5px solid #1E3A8A;
+}
+
+input[type="datetime-local"]::-webkit-calendar-picker-indicator {
+  filter: invert(39%) sepia(10%) saturate(0) hue-rotate(100deg) brightness(100) contrast(100);
+}
